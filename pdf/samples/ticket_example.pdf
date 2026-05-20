@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1390 >>
+stream
+0.4863 0.2275 0.9294 rg 0.00 772.00 595.00 70.00 re f
+0 g BT /F1 20 Tf 40.00 807.00 Td (EventHub Pro - TICKET #00008) Tj ET
+0 g BT /F1 18 Tf 40.00 737.00 Td (UX Design Workshop) Tj ET
+0 g BT /F1 13 Tf 40.00 697.00 Td (Participant : salma) Tj ET
+0 g BT /F1 13 Tf 40.00 674.00 Td (Email : salmarbib@gmail.com) Tj ET
+0 g BT /F1 13 Tf 40.00 637.00 Td (Date : 28/07/2026 14:00) Tj ET
+0 g BT /F1 13 Tf 40.00 614.00 Td (Lieu : Ecole Nationale des Arts, Marrakech) Tj ET
+0 g BT /F1 12 Tf 40.00 577.00 Td (Categorie : DESIGN) Tj ET
+0 g BT /F1 12 Tf 40.00 554.00 Td (Inscrit le : 20/05/2026 12:23) Tj ET
+40.00 517.00 m 555.00 517.00 l S
+0 g BT /F1 12 Tf 380.00 697.00 Td (QR verification) Tj ET
+0.0588 0.1216 0.2392 rg 380.00 559.00 118.00 118.00 re f
+1.0000 1.0000 1.0000 rg 395.00 642.00 20.00 20.00 re f
+1.0000 1.0000 1.0000 rg 448.00 642.00 20.00 20.00 re f
+1.0000 1.0000 1.0000 rg 395.00 587.00 20.00 20.00 re f
+0 g BT /F1 8 Tf 365.00 537.00 Td (2|8|fce5c74a5ce86803b712187aabd4dacad6ed305c702928c96535542d283bf3ea) Tj ET
+0 g BT /F1 12 Tf 40.00 482.00 Td (Element creatif : Pass numerique nominatif avec code de validation unique.) Tj ET
+0 g BT /F1 9 Tf 40.00 442.00 Td (Desinscription : http://localhost./events/unsubscribe.php?token=fce5c74a5ce86803b712187aabd4dacad6ed305c702928c96535542d283bf3ea) Tj ET
+0 g BT /F1 10 Tf 40.00 82.00 Td (A presenter a l entree. Genere par EventHub Pro.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001627 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1753
+%%EOF

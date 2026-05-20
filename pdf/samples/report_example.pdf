@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1002 >>
+stream
+0.0588 0.1216 0.2392 rg 0.00 772.00 595.00 70.00 re f
+0 g BT /F1 18 Tf 40.00 807.00 Td (EventHub Pro - Rapport organisateur) Tj ET
+0 g BT /F1 11 Tf 40.00 760.00 Td (DevFest Marrakech 2026) Tj ET
+0 g BT /F1 20 Tf 45.00 727.00 Td (Resume executif) Tj ET
+0 g BT /F1 13 Tf 45.00 682.00 Td (Evenement : DevFest Marrakech 2026) Tj ET
+0 g BT /F1 13 Tf 45.00 657.00 Td (Date : 20/09/2026 09:00) Tj ET
+0 g BT /F1 13 Tf 45.00 632.00 Td (Lieu : ENSA Marrakech - Grand Amphi) Tj ET
+0 g BT /F1 13 Tf 45.00 607.00 Td (Organisateur : orga@ensa.ma) Tj ET
+0 g BT /F1 14 Tf 45.00 557.00 Td (Capacite : 200) Tj ET
+0 g BT /F1 14 Tf 45.00 527.00 Td (Inscrits : 2) Tj ET
+0 g BT /F1 14 Tf 45.00 497.00 Td (Places disponibles : 198) Tj ET
+0 g BT /F1 14 Tf 45.00 467.00 Td (Taux de remplissage : 1%) Tj ET
+0 g BT /F1 11 Tf 45.00 412.00 Td (Rapport genere le : 20/05/2026 11:29) Tj ET
+40.00 57.00 m 555.00 57.00 l S
+0 g BT /F1 9 Tf 40.00 37.00 Td (Genere le 20/05/2026 11:29) Tj ET
+0 g BT /F1 9 Tf 500.00 37.00 Td (Page 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1050 >>
+stream
+0.0588 0.1216 0.2392 rg 0.00 772.00 595.00 70.00 re f
+0 g BT /F1 18 Tf 40.00 807.00 Td (EventHub Pro - Rapport organisateur) Tj ET
+0 g BT /F1 11 Tf 40.00 760.00 Td (DevFest Marrakech 2026) Tj ET
+0 g BT /F1 20 Tf 45.00 727.00 Td (Liste des inscrits) Tj ET
+0 g BT /F1 10 Tf 45.00 687.00 Td (No) Tj ET
+0 g BT /F1 10 Tf 90.00 687.00 Td (Nom) Tj ET
+0 g BT /F1 10 Tf 260.00 687.00 Td (Email) Tj ET
+0 g BT /F1 10 Tf 440.00 687.00 Td (Inscription) Tj ET
+45.00 672.00 m 550.00 672.00 l S
+0 g BT /F1 9 Tf 45.00 649.00 Td (1) Tj ET
+0 g BT /F1 9 Tf 90.00 649.00 Td (Salma Benali) Tj ET
+0 g BT /F1 9 Tf 260.00 649.00 Td (salma@example.ma) Tj ET
+0 g BT /F1 9 Tf 440.00 649.00 Td (18/05/2026 11:43) Tj ET
+0 g BT /F1 9 Tf 45.00 625.00 Td (2) Tj ET
+0 g BT /F1 9 Tf 90.00 625.00 Td (Yassine El Fassi) Tj ET
+0 g BT /F1 9 Tf 260.00 625.00 Td (yassine@example.ma) Tj ET
+0 g BT /F1 9 Tf 440.00 625.00 Td (14/05/2026 11:43) Tj ET
+40.00 57.00 m 555.00 57.00 l S
+0 g BT /F1 9 Tf 40.00 37.00 Td (Genere le 20/05/2026 11:29) Tj ET
+0 g BT /F1 9 Tf 500.00 37.00 Td (Page 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1588 >>
+stream
+0.0588 0.1216 0.2392 rg 0.00 772.00 595.00 70.00 re f
+0 g BT /F1 18 Tf 40.00 807.00 Td (EventHub Pro - Rapport organisateur) Tj ET
+0 g BT /F1 11 Tf 40.00 760.00 Td (DevFest Marrakech 2026) Tj ET
+0 g BT /F1 18 Tf 45.00 727.00 Td (Statistiques visuelles - 7 derniers jours) Tj ET
+65.00 202.00 m 545.00 202.00 l S
+65.00 202.00 m 65.00 522.00 l S
+0.1451 0.3882 0.9216 rg 85.00 202.00 45.00 320.00 re f
+0 g BT /F1 10 Tf 99.00 540.00 Td (1) Tj ET
+0 g BT /F1 9 Tf 88.00 184.00 Td (14/05) Tj ET
+0.1451 0.3882 0.9216 rg 150.00 202.00 45.00 0.00 re f
+0 g BT /F1 10 Tf 164.00 220.00 Td (0) Tj ET
+0 g BT /F1 9 Tf 153.00 184.00 Td (15/05) Tj ET
+0.1451 0.3882 0.9216 rg 215.00 202.00 45.00 0.00 re f
+0 g BT /F1 10 Tf 229.00 220.00 Td (0) Tj ET
+0 g BT /F1 9 Tf 218.00 184.00 Td (16/05) Tj ET
+0.1451 0.3882 0.9216 rg 280.00 202.00 45.00 0.00 re f
+0 g BT /F1 10 Tf 294.00 220.00 Td (0) Tj ET
+0 g BT /F1 9 Tf 283.00 184.00 Td (17/05) Tj ET
+0.1451 0.3882 0.9216 rg 345.00 202.00 45.00 320.00 re f
+0 g BT /F1 10 Tf 359.00 540.00 Td (1) Tj ET
+0 g BT /F1 9 Tf 348.00 184.00 Td (18/05) Tj ET
+0.1451 0.3882 0.9216 rg 410.00 202.00 45.00 0.00 re f
+0 g BT /F1 10 Tf 424.00 220.00 Td (0) Tj ET
+0 g BT /F1 9 Tf 413.00 184.00 Td (19/05) Tj ET
+0.1451 0.3882 0.9216 rg 475.00 202.00 45.00 0.00 re f
+0 g BT /F1 10 Tf 489.00 220.00 Td (0) Tj ET
+0 g BT /F1 9 Tf 478.00 184.00 Td (20/05) Tj ET
+0 g BT /F1 10 Tf 45.00 122.00 Td (Axes : X = jours, Y = nombre d inscriptions.) Tj ET
+40.00 57.00 m 555.00 57.00 l S
+0 g BT /F1 9 Tf 40.00 37.00 Td (Genere le 20/05/2026 11:29) Tj ET
+0 g BT /F1 9 Tf 500.00 37.00 Td (Page 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000001251 00000 n 
+0000001377 00000 n 
+0000002479 00000 n 
+0000002605 00000 n 
+0000004245 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+4371
+%%EOF

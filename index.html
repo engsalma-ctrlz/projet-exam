@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EventHub Pro - MVP</title>
+  <style>
+    :root{--navy:#0f1f3d;--blue:#2563eb;--amber:#f59e0b;--green:#16a34a;--red:#dc2626;--bg:#f1f5f9;--line:#e2e8f0}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1e293b;font-family:Arial,sans-serif}button,input,select,textarea{font:inherit}
+    header{background:linear-gradient(135deg,#0f1f3d,#0c4a6e);color:#fff;padding:22px 24px;position:sticky;top:0;z-index:10;box-shadow:0 10px 28px rgba(15,31,61,.18)}
+    .wrap{max-width:1120px;margin:auto}.top{display:flex;justify-content:space-between;gap:16px;align-items:center}.brand{font-weight:800;font-size:22px}.brand span{color:var(--amber)}
+    nav,.authbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}nav button,.ghost{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:9px 13px;cursor:pointer}.active{background:var(--amber)!important;color:#111827!important}.user-pill{font-size:13px;color:#dbeafe;border:1px solid rgba(255,255,255,.22);padding:8px 10px;border-radius:999px}
+    .hero{background:linear-gradient(135deg,#0f1f3d,#0c4a6e);color:#fff;padding:48px 24px 56px}.hero h1{font-size:42px;line-height:1.05;margin:0 0 12px}.hero p{color:#cbd5e1;max-width:680px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.stat{background:rgba(255,255,255,.08);border-radius:8px;padding:18px}.num{font-size:34px;font-weight:800}
+    main{padding:28px 24px}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}.input{border:1px solid #cbd5e1;border-radius:8px;padding:11px 12px;background:#fff;min-width:190px}.grow{flex:1}
+    .tabs{display:flex;gap:8px;margin:14px 0 24px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;cursor:pointer}.tabs .active{background:var(--navy)!important;color:#fff!important}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(15,31,61,.06)}.card{overflow:hidden;display:flex;flex-direction:column}.stripe{height:6px}.card-body{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}.badge{display:inline-block;border-radius:999px;padding:4px 9px;font-size:11px;text-transform:uppercase;font-weight:700}.muted{color:#64748b;font-size:13px}.desc{font-size:13px;line-height:1.45}.bar{height:7px;border-radius:999px;background:#e2e8f0;overflow:hidden}.bar span{display:block;height:100%;border-radius:999px}.primary{border:0;background:var(--blue);color:white;border-radius:8px;padding:11px 14px;font-weight:700;cursor:pointer}.primary:disabled{opacity:.45;cursor:not-allowed}
+    .panel{padding:22px;margin-bottom:18px}.hidden{display:none!important}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.full{grid-column:1/-1}label{display:block;font-size:12px;font-weight:700;color:#475569;margin-bottom:6px;text-transform:uppercase}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px}.top-row{display:flex;align-items:center;gap:12px;padding:12px;background:#f8fafc;border-radius:8px;margin-bottom:10px}
+    .modal{position:fixed;inset:0;background:rgba(15,31,61,.55);display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}.modal-box{background:#fff;border-radius:8px;max-width:520px;width:100%;padding:22px}.toast-wrap{position:fixed;right:18px;bottom:18px;display:grid;gap:10px;z-index:30}.toast{padding:13px 15px;border-radius:8px;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.18)}.success{background:var(--green)}.error{background:var(--red)}.info{background:var(--blue)}.notice{padding:14px;border:1px solid #bfdbfe;background:#eff6ff;color:#1e40af;border-radius:8px;margin-bottom:14px}.switch{display:flex;gap:8px;margin-bottom:14px}.switch button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px;cursor:pointer}.switch button.active{background:var(--navy)!important;color:#fff!important}
+    .skeleton{height:160px;background:linear-gradient(90deg,#e2e8f0,#f8fafc,#e2e8f0);background-size:300% 100%;animation:sh 1.2s infinite;border-radius:8px}@keyframes sh{to{background-position:-300% 0}}
+    @media(max-width:850px){.grid,.stats,.kpis,.form-grid{grid-template-columns:1fr}.hero h1{font-size:32px}.top{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand">EventHub <span>Pro</span></div>
+      <nav>
+        <button class="nav-btn active" data-section="events">Evenements</button>
+        <button class="nav-btn organizer-only hidden" data-section="dashboard">Dashboard</button>
+        <button class="nav-btn organizer-only hidden" data-section="create">Creer</button>
+      </nav>
+      <div class="authbar">
+        <span id="user-pill" class="user-pill hidden"></span>
+        <button id="btn-open-login" class="ghost" onclick="openAuthModal('login')">Connexion</button>
+        <button id="btn-open-signup" class="ghost" onclick="openAuthModal('signup')">Creer un compte</button>
+        <button id="btn-logout" class="ghost hidden" onclick="logout()">Deconnexion</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Gestion d'evenements, inscriptions, tickets PDF et alertes.</h1>
+      <p>MVP PHP avance - PDO, Ajax, generation PDF, notifications email, statistiques temps reel et bonus anti-doublon.</p>
+      <div class="stats">
+        <div class="stat"><div class="num" id="h-total">0</div><div>Evenements</div></div>
+        <div class="stat"><div class="num" id="h-inscrits">0</div><div>Inscrits</div></div>
+        <div class="stat"><div class="num" id="h-complets">0</div><div>Complets</div></div>
+        <div class="stat"><div class="num" id="h-new24">0</div><div>Nouveaux 24h</div></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="sec-events">
+      <div class="toolbar">
+        <input id="search-input" class="input grow" placeholder="Rechercher un evenement..." oninput="debounceSearch()">
+        <select id="filter-category" class="input" onchange="loadEvents()">
+          <option value="">Toutes categories</option>
+          <option value="tech">Tech</option><option value="design">Design</option><option value="business">Business</option><option value="science">Science</option>
+        </select>
+        <select id="filter-places" class="input" onchange="loadEvents()">
+          <option value="">Toutes places</option><option value="1">Avec places disponibles</option>
+        </select>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="all">Tous</button>
+        <button class="tab-btn" data-tab="upcoming">A venir</button>
+        <button class="tab-btn" data-tab="full">Complets</button>
+      </div>
+      <div id="events-grid" class="grid"></div>
+    </section>
+
+    <section id="sec-dashboard" class="hidden">
+      <div id="dashboard-lock" class="notice hidden">Connectez-vous avec un compte organisateur pour acceder au dashboard.</div>
+      <div class="panel">
+        <h2>Dashboard organisateur</h2>
+        <p class="muted">Actualisation automatique toutes les 30 secondes. <span id="last-update">En attente...</span></p>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><div class="muted">Total inscrits</div><div class="num" id="kpi-total">0</div></div>
+        <div class="kpi"><div class="muted">Nouveaux 24h</div><div class="num" id="kpi-new-24h">0</div></div>
+        <div class="kpi"><div class="muted">Taux moyen</div><div class="num" id="kpi-taux">0%</div></div>
+        <div class="kpi"><div class="muted">Alertes 80%</div><div class="num" id="kpi-alertes">0</div></div>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <h3>Top 3 des evenements les plus remplis</h3>
+        <div id="top-list"></div>
+      </div>
+    </section>
+
+    <section id="sec-create" class="hidden">
+      <div id="create-lock" class="notice hidden">La creation d'evenement est reservee aux organisateurs.</div>
+      <div class="panel">
+        <h2>Creer un evenement</h2>
+        <div class="form-grid">
+          <div><label>Titre *</label><input id="f-title" class="input" style="width:100%"></div>
+          <div><label>Categorie *</label><select id="f-category" class="input" style="width:100%"><option value="">Choisir</option><option value="tech">Tech</option><option value="design">Design</option><option value="business">Business</option><option value="science">Science</option></select></div>
+          <div class="full"><label>Description *</label><textarea id="f-description" class="input" style="width:100%;min-height:90px"></textarea></div>
+          <div><label>Date *</label><input id="f-date" type="datetime-local" class="input" style="width:100%"></div>
+          <div><label>Lieu *</label><input id="f-location" class="input" style="width:100%"></div>
+          <div><label>Capacite *</label><input id="f-capacity" type="number" min="1" class="input" style="width:100%"></div>
+          <div><label>Email organisateur *</label><input id="f-email" type="email" class="input" style="width:100%" autocomplete="off" placeholder="email qui recevra le rapport PDF"></div>
+          <button id="btn-create" class="primary full" onclick="submitCreate()">Creer l'evenement</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-register" class="modal hidden">
+    <div class="modal-box">
+      <h3 id="modal-title">Inscription</h3>
+      <p class="muted" id="modal-info"></p>
+      <label>Nom complet *</label><input id="r-name" class="input" style="width:100%;margin-bottom:12px">
+      <label>Email *</label><input id="r-email" type="email" class="input" style="width:100%;margin-bottom:18px">
+      <button id="btn-register" class="primary" style="width:100%" onclick="submitRegister()">S'inscrire et recevoir le ticket PDF</button>
+      <button class="input" style="width:100%;margin-top:10px;cursor:pointer" onclick="closeRegisterModal()">Annuler</button>
+    </div>
+  </div>
+  <div id="modal-auth" class="modal hidden">
+    <div class="modal-box">
+      <h3 id="auth-title">Connexion</h3>
+      <div class="switch">
+        <button id="auth-tab-login" class="active" onclick="setAuthMode('login')">Connexion</button>
+        <button id="auth-tab-signup" onclick="setAuthMode('signup')">Creer un compte</button>
+      </div>
+      <div id="signup-fields" class="hidden">
+        <label>Nom complet *</label>
+        <input id="auth-name" class="input" style="width:100%;margin-bottom:12px">
+        <label>Type de compte *</label>
+        <select id="auth-role" class="input" style="width:100%;margin-bottom:12px">
+          <option value="participant">Participant</option>
+          <option value="organizer">Organisateur</option>
+        </select>
+      </div>
+      <label>Email *</label>
+      <input id="auth-email" type="email" class="input" style="width:100%;margin-bottom:12px">
+      <label>Mot de passe *</label>
+      <input id="auth-password" type="password" class="input" style="width:100%;margin-bottom:18px" placeholder="Minimum 6 caracteres">
+      <button id="btn-auth-submit" class="primary" style="width:100%" onclick="submitAuth()">Se connecter</button>
+      <button class="input" style="width:100%;margin-top:10px;cursor:pointer" onclick="closeAuthModal()">Annuler</button>
+      <p class="muted">Compte test organisateur : orga@ensa.ma / password123</p>
+    </div>
+  </div>
+  <div id="toast-container" class="toast-wrap"></div>
+  <script src="assets/js/app.js?v=20260520-mail-recipient"></script>
+</body>
+</html>
